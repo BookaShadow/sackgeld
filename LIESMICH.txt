@@ -1,0 +1,32 @@
+# LIESMICH – so kommt die App auf GitHub
+
+Diese Datei begleitet die Anleitung „familientest-anleitung". Hier nur das Wichtigste zum Hochladen.
+
+## Bevor du hochlädst
+- Lege dir zuerst bei Supabase die zwei Werte bereit (Project URL + anon-Schlüssel) und führe das Datenbank-Rezept aus (siehe Anleitung Teil 1).
+
+## Auf GitHub stellen
+1. Neues Repository auf github.com anlegen, Name **genau `sackgeld`**, **Public**.
+2. „Add file" → „Upload files". Ziehe **alle Dateien und Ordner aus diesem entpackten Ordner** ins Fenster
+   (also: index.html, package.json, vite.config.js, .gitignore, der Ordner `src`, der Ordner `public`
+   und der Ordner `.github`). Unten „Commit changes".
+
+   Falls dein Computer den Ordner `.github` versteckt und er nicht mitkommt:
+   „Add file" → „Create new file", als Dateiname genau eingeben:
+   `.github/workflows/deploy.yml`
+   und den Inhalt der mitgelieferten Datei `deploy.yml` hineinkopieren. „Commit changes".
+
+## Deine zwei Werte einsetzen
+3. Im Repository die Datei `src/config.js` öffnen → Bleistift (Edit).
+   Trage Project URL und anon-Schlüssel ein (zwischen die Anführungszeichen).
+   Den `FAMILY_CODE` lässt du auf allen Geräten gleich. „Commit changes".
+
+## Veröffentlichen
+4. „Settings" → „Pages" → unter „Source" **„GitHub Actions"** wählen. Ein paar Minuten warten.
+5. Deine Adresse erscheint als `https://DEINNAME.github.io/sackgeld/`.
+
+## Hinweise
+- Solange die Werte in `config.js` noch nicht eingetragen sind, läuft die App im „Lokal"-Modus
+  (sie funktioniert, speichert aber nichts geräteübergreifend). Sobald die Werte stehen, zeigt die
+  App oben „Live · synchron".
+- Updates später: einfach geänderte Dateien erneut hochladen – die Adresse bleibt gleich.
